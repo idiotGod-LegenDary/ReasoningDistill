@@ -1,0 +1,4 @@
+{
+  "gpu_policy": "exclusive",
+  "gpu_min_free_mib": 20000
+}

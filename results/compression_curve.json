@@ -1,0 +1,50 @@
+[
+  {
+    "gamma": "1.0",
+    "correct": 1098,
+    "mean_cot_tokens": 318.40181956027294,
+    "at_cap": 63,
+    "author_accuracy_pct": 83.09325246398787,
+    "author_mean_cot_tokens": 319.05458680818805
+  },
+  {
+    "gamma": "0.9",
+    "correct": 1105,
+    "mean_cot_tokens": 260.9984836997726,
+    "at_cap": 23,
+    "author_accuracy_pct": 83.32069749810462,
+    "author_mean_cot_tokens": 262.9128127369219
+  },
+  {
+    "gamma": "0.8",
+    "correct": 1066,
+    "mean_cot_tokens": 250.3100833965125,
+    "at_cap": 18,
+    "author_accuracy_pct": 82.2592873388931,
+    "author_mean_cot_tokens": 250.8354814253222
+  },
+  {
+    "gamma": "0.7",
+    "correct": 1046,
+    "mean_cot_tokens": 230.97573919636088,
+    "at_cap": 21,
+    "author_accuracy_pct": 80.0606520090978,
+    "author_mean_cot_tokens": 233.32069749810464
+  },
+  {
+    "gamma": "0.6",
+    "correct": 1013,
+    "mean_cot_tokens": 198.92191053828657,
+    "at_cap": 11,
+    "author_accuracy_pct": 76.80060652009098,
+    "author_mean_cot_tokens": 199.4275966641395
+  },
+  {
+    "gamma": "0.5",
+    "correct": 986,
+    "mean_cot_tokens": 169.02198635329796,
+    "at_cap": 16,
+    "author_accuracy_pct": 74.60197119029569,
+    "author_mean_cot_tokens": 169.70053070507961
+  }
+]

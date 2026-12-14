@@ -1,0 +1,63 @@
+{
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_relative": "models/qwen2.5_3b_instruct",
+  "runtime": {
+    "tuft": "0.2.2",
+    "tinker": "0.25.0",
+    "torch": "2.11.0",
+    "vllm": "0.24.0",
+    "peft": "0.20.0"
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 17610,
+    "max_model_len": 2048,
+    "sampling_max_model_len": 1536,
+    "sampling_memory_fraction": 0.35,
+    "tensor_parallel_size": 1,
+    "max_lora_rank": 8,
+    "max_loras": 4,
+    "lora_alpha_ratio": 2,
+    "micro_batch_size": 1
+  },
+  "rank": 8,
+  "alpha": 16,
+  "target_modules": [
+    "down_proj",
+    "gate_proj",
+    "k_proj",
+    "o_proj",
+    "q_proj",
+    "up_proj",
+    "v_proj"
+  ],
+  "pinned_model_sha256": {
+    "models/qwen2.5_3b_instruct/config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+    "models/qwen2.5_3b_instruct/generation_config.json": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+    "models/qwen2.5_3b_instruct/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "models/qwen2.5_3b_instruct/tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "models/qwen2.5_3b_instruct/model.safetensors.index.json": "bc8aaa0c87d4335177e01c765f1de0db81661c67c1a72fbfb0d521b09f5ddc56",
+    "models/qwen2.5_3b_instruct/model-00001-of-00002.safetensors": "67347b23fb4165b652eb6611f5e1f2a06dfcddba8e909df1b2b0b1857bee06c2",
+    "models/qwen2.5_3b_instruct/model-00002-of-00002.safetensors": "a40d941d0e7e0b966ad8b62bb6d6b7c88cce1299197b599d9d0a4ce59aabfc1d"
+  },
+  "training": {
+    "cap": 512,
+    "learning_rate": 2e-05,
+    "questions_per_update": 6,
+    "online_per_update": 3,
+    "opd_weight": 0.35,
+    "clip": 3.0,
+    "eval_concurrency": 12,
+    "updates": 16,
+    "archive_steps": [
+      8,
+      16
+    ]
+  },
+  "checksums": {
+    "sources/TokenSkip/datasets/gsm8k/train.jsonl": "eb28ef6d91a70f791eec906f9a7af0bac57f6dedb94ad0c75a296d490c09ead5",
+    "sources/TokenSkip/datasets/gsm8k/test.jsonl": "fd32e8e549626b0dcce350eec7bbace9c463ddbcfa1c0303ba5abe9122450839",
+    "sources/TuFT/examples/on_policy_distillation/dataset.py": "d4fbac9a0c53a00849903706d19bbd0b0e4a460f037748a1e0d8a2b539522fad",
+    "sources/TokenSkip/data_processing/answer_extraction.py": "2d0b90ecdada3b040939a01712757d947e8dc4f7f42c5feb0634105617aac867"
+  }
+}
